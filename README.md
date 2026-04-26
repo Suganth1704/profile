@@ -13,6 +13,7 @@
 - **Backend & APIs:** FastAPI, REST API Development  
 - **AI / LLM Frameworks:** LangChain, LangGraph, Streamlit  
 - **Big Data & Data Engineering:** PySpark, Impala
+- **Vector Databases:** ChromaDB, FAISS
 - **Workflow & Automation:** Oozie, Quartz (Python-based automation), WebHDFS  
 - **Testing:** Pytest (unit testing)  
 - **Tools & Platforms:** Git, Linux/Unix, Hue  
