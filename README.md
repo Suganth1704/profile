@@ -1,7 +1,7 @@
 # Hi there, I'm Suganth 👋
 
 ## About me
-- 💼 Python Developer with 3+ years of experience.
+- 💼 Python Developer with 3.8+ years of experience.
 - 🔭 Currently working on backend automation, REST APIs, and data engineering pipelines.
 - 🌱 Actively learning **AI application development** using LangChain, LangGraph, and Streamlit.
 - 🧠 Exploring LLM-based workflows, agent orchestration, and prompt-driven applications.
